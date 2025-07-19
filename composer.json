@@ -1,0 +1,8 @@
+{
+  "name": "argora/tabler-assets",
+  "description": "Compiled Tabler UI assets (CSS, JS, fonts, etc.) for PHP projects without NPM",
+  "version": "1.4.0",
+  "type": "library",
+  "license": "MIT",
+  "minimum-stability": "stable"
+}
