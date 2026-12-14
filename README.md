@@ -7,7 +7,7 @@ You can install it via Composer and **automatically copy the assets into your pu
 
 ---
 
-## 📦 Package Contents
+## Package Contents
 
 After installation, you'll find the following folders inside:
 
@@ -21,7 +21,7 @@ vendor/argora/tabler-assets/public/
 
 ---
 
-## ✅ How to Use in Your PHP Project
+## How to Use in Your PHP Project
 
 1. **Require the package via Composer:**
 
@@ -55,7 +55,7 @@ composer require argora/tabler-assets
 
 ---
 
-## 🔄 Updating
+## Updating
 
 To get the latest version of the assets:
 
@@ -67,9 +67,9 @@ This will pull any new versions and re-copy the assets if you have the scripts c
 
 ---
 
-## 📖 About This Package
+## About This Package
 
-- **Version:** 1.4.0  
+- **Version:** 1.8.2  
 - **License:** MIT  
 - **Source:** [https://github.com/tabler/tabler](https://github.com/tabler/tabler)
 
@@ -80,7 +80,7 @@ All original rights and credit belong to the Tabler team. This package simply ma
 
 ---
 
-## 📝 License
+## License
 
 This package and the original Tabler code are distributed under the **MIT License**.
 
